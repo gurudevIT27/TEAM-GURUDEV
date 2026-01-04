@@ -1,0 +1,13 @@
+sqlalchemy
+python-jose
+passlib[bcrypt]
+joblib
+scikit-learn
+pandas
+numpy
+openpyxl
+django
+djangorestframework
+django-cors-headers
+mongoengine
+pymongo
